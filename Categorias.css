@@ -1,0 +1,311 @@
+* {
+  margin: 0;
+}
+
+:root {
+  --cor-header: rgb(60, 5, 5);
+  --cor-header2: rgb(87, 9, 9);
+  --cor-footer: rgb(60, 5, 5);
+  --cor-texto: white;
+}
+
+body {
+  background-image: linear-gradient(rgb(35, 33, 33), rgb(21, 19, 19));
+  /*faz com que fique em gradiente*/
+}
+
+.logo {
+  padding-right: 15px;
+}
+
+nav {
+  /*para que as nav's ficassem centralizadas verticalmente*/
+  align-self: center;
+}
+
+.header {
+  background-color: var(--cor-header);
+  width: 100;
+  color: var(--cor-texto);
+  padding: 30px 45px 30px 45px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.div1header {
+  /*primeiro div com a logo e etc*/
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 80px;
+}
+
+.div2header {
+  /*segunda div com a bibliotca, categorias e novidades*/
+  display: flex;
+  height: 35px;
+  justify-items: center;
+  align-content: center;
+}
+
+.rg {
+  font-family: "Special Gothic Condensed One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  /*font-weight: 400;
+  font-style: normal;*/
+  font-size: 35px;
+  text-decoration: none;
+  color: var(--cor-texto);
+  display: flex;
+  flex-direction: row;
+  transition: color 0.3s ease-in;
+  transition: color 0.3s ease-out;
+}
+
+.rg:hover {
+  /*animação de mudar de cor do nome do site*/
+  color: rgb(216, 203, 203);
+}
+
+.botoesheader1 {
+  /* entrar e cadastrar*/
+  text-decoration: none;
+  color: var(--cor-texto);
+  font-family: Arial, Helvetica, sans-serif;
+  border: 2px rgb(168, 2, 2) solid;
+  border-radius: 5px;
+  background-color: rgb(168, 2, 2);
+  padding: 5px 5px;
+}
+
+.header2 {
+  /* engloba biblioteca, categorias e novidades*/
+  display: flex;
+  flex-direction: row;
+  background-color: var(--cor-header2);
+  height: 35px;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 0px;
+}
+
+.he2escritas {
+  /*biblioteca, categorias e novidades*/
+  text-decoration: none;
+  color: var(--cor-texto);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  padding-right: 20px;
+  padding-left: 20px;
+  transition: color 0.3s ease-in;
+  transition: color 0.3s ease-out;
+  transition: font-size 0.3s ease-in;
+  transition: font-size 0.3s ease-out;
+}
+
+.he2escritas:hover {
+  /*animação desses botões*/
+  color: rgb(190, 178, 178);
+  font-size: 16px;
+}
+
+/*main*/
+.hum {
+  /*h1*/
+  font-size: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--cor-texto);
+  margin: 0px 35px;
+  padding: 20px 10px;
+  text-shadow: 2px 2px black;
+}
+
+.hdois {
+  /*categorias*/
+  color: var(--cor-texto);
+  padding: 20px 10px;
+  font-size: 20px;
+  margin: 0px 35px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-shadow: 2px 2px black;
+  /*sombra preta, 2px para direita, 2px para baixo*/
+}
+
+.destaqueh2 {
+  /*DESTAQUES (escrita)*/
+  color: var(--cor-texto);
+  padding: 20px 10px;
+  padding-top: 30px;
+  font-size: 35px;
+  margin: 0px 35px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-shadow: 2px 2px black;
+}
+
+.destaques {
+  /*engloba tds as escritas e imgs*/
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding-bottom: 90px;
+  color: var(--cor-texto);
+  text-decoration: none;
+}
+
+.as {
+  /*class/div usada para fazer as "legendas" com os preços das imagens*/
+  background-color: var(--cor-header2);
+  transition: transform 0.3s ease-in-out;
+  filter: drop-shadow(0 0 1rem black);
+  color: var(--cor-texto);
+  text-decoration: none;
+  padding: 10px;
+  /*colocou borda sem querer*/
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.as:hover {
+  /*animação*/
+  transform: scale(1.05);
+}
+
+/*16 e 18*/
+.um {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.tres {
+  align-self: center;
+  padding-right: 20px;
+}
+
+/*.imgdestaque{
+    transition: transform 0.3s ease-in-out;/*transição que faz a img ficar maior
+    box-shadow: 10px 10px 10px black;  outro modo de colocar sombra na img
+}
+
+.imgdestaque:hover{
+    /*transform: scale(1.05);/*hover que faz o aumento na img acontecer
+}*/
+
+/*.imgs{
+    transition: transform 0.5s ease-in-out;
+    filter: drop-shadow(0 0 1rem black);
+}
+
+.imgs:hover{
+    transform: scale(1.1);
+}*/
+
+.shooter {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding-bottom: 50px;
+}
+
+p {
+  color: var(--cor-texto);
+  display: flex;
+  align-self: flex-end;
+  font-size: 15px;
+  color: rgb(244, 188, 188);
+}
+
+/*parte chata das promos*/
+.ppromoescrita {
+  /*pega tds as escritas da promo*/
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  align-items: baseline;
+}
+
+.ppromooriginal {
+  /*valor original (sem a promo)*/
+  color: rgb(187, 71, 71);
+}
+
+.ppromoporcentagem {
+  /* porcentagem de promo*/
+  background-color: red;
+  border: 3px red solid;
+  border-radius: 10px;
+  padding-inline: 5px;
+}
+
+strong {
+  /*valor com promo*/
+  font-size: 17px;
+  color: rgb(247, 113, 113);
+}
+
+/*termina a parte chata das promos*/
+
+/*categorias*/
+.terror {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding-bottom: 50px;
+}
+
+.acao {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding-bottom: 50px;
+}
+
+.sobrevivencia {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding-bottom: 50px;
+}
+
+.rpg {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding-bottom: 50px;
+}
+
+.rv {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding-bottom: 50px;
+}
+
+.promocoes {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  row-gap: 40px;
+  padding-bottom: 50px;
+}
+
+.gratis {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  row-gap: 40px;
+  padding-bottom: 70px;
+}
+
+.footer {
+  background-color: var(--cor-footer);
+  color: var(--cor-texto);
+  padding: 15px;
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  justify-items: center;
+}
