@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>site de jogos</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Special+Gothic+Condensed+One&display=swap');
+    </style>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+<link rel="stylesheet" href="./site de jogos_files/biblioteca.css"></head>
+
+<body>
+    <header>
+        <div class="header">
+            <div class="div1header">
+                <a href="http://127.0.0.1:5500/categorias.html"></a>
+                <a href="http://127.0.0.1:5500/categorias.html"> <img class="logo" src="./site de jogos_files/lobomau.png" width="100px" height="100px"></a>
+                <nav>
+                    <a class="rg" href="http://127.0.0.1:5500/index.html">Rigardo Games</a>
+                </nav>
+            </div>
+            <div class="div2header">
+                <nav>
+                    <a class="botoesheader1" href="http://127.0.0.1:5500/entrar.html">Entrar</a>
+                    <a class="botoesheader1" href="http://127.0.0.1:5500/cadastrar.html">Cadastrar-se</a>
+                </nav>
+            </div>
+        </div>
+        <div class="header2">
+            <nav>
+                <a class="he2escritas" href="http://127.0.0.1:5500/index.html">Biblioteca</a>
+                <a class="he2escritas" href="http://127.0.0.1:5500/categorias.html">Categorias</a>
+                <a class="he2escritas" href="http://127.0.0.1:5500/novidades.html">Novidades</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="os2juntos">
+            <div class="textosdabiblioteca">
+                <div class="lupaepesquisa">
+                    <input class="pesquisar" type="search" placeholder="Pesquisar">
+                    <img class="lupa" src="./site de jogos_files/lupa.png" width="30" height="30">
+                </div>
+
+                <h1>
+                    Biblioteca de jogos
+                </h1>
+                <br>
+                <h3>
+                    - Batman Arkham <br><br>
+                    - Dead by Daylight<br><br>
+                    - Resident Evil 4 <br><br>
+                    - Counter Strike 2 <br><br>
+                    - Borderlands 4 <br><br>
+                    - Alan Wake 2
+                </h3>
+            </div>
+            <div class="textonenhumjogo">
+                <img class="imagemdothelast" src="./site de jogos_files/batman.jpg">
+                <img class="imagemdothelast" src="./site de jogos_files/deadby.jpg">
+                <img class="imagemdothelast" src="./site de jogos_files/residentevil.jpg">
+                <img class="imagemdothelast" src="./site de jogos_files/Counter-Strike-2.jpg">
+                <img class="imagemdothelast" src="./site de jogos_files/borderlands-4-14saz.jpg">
+                <img class="imagemdothelast" src="./site de jogos_files/alanwake.jpg">
+            </div>
+        </div>
+    </main>
+    </body></html>

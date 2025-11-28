@@ -8,6 +8,7 @@ body {
   flex-direction: column;
   background-color: black;
   /*faz com que fique em gradiente*/
+  min-height: 100vh;
 }
 
 :root {
@@ -36,13 +37,11 @@ body {
 .header {
   display: flex;
   background-color: var(--cor_header);
-  width: 94%;
-  height: 130px;
   background-color: var(--cor-header);
-  width: 100;
+  width: 94%;
   height: 80px;
   color: var(--cor-texto);
-  padding: 30px 45px 30px 45px;
+  padding: 2% 3% 2% 3%;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
@@ -122,7 +121,7 @@ body {
   text-decoration: none;
   color: var(--cor-texto);
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 15px;
+  font-size: 95%;
   padding-right: 20px;
   padding-left: 20px;
   transition: color 0.3s ease-in;
@@ -154,7 +153,6 @@ h3 {
 }
 
 .entrar {
-  margin-left: 550px;
   margin-top: 1%;
   text-align: center;
   background-color: rgb(57, 0, 0);
@@ -163,8 +161,14 @@ h3 {
   height: 405px;
 }
 
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 .suasenha {
-  margin-bottom: 50px;
+  margin-bottom: 20px;
 }
 
 .Cadastrar {
@@ -178,4 +182,46 @@ h3 {
 
 input {
   height: 20px;
+}
+
+@media(max-width: 600px) {
+  .he2escritas {
+    font-size: 4vw;
+  }
+
+  .rg {
+    font-size: 7vw;
+  }
+
+  .entrar {
+    width: 50%;
+    height: 120;
+  }
+
+  h1 {
+    font-size: 10vw;
+  }
+
+  h2 {
+    font-size: 5vw;
+  }
+
+  input {
+    font-size: 3vw;
+    height: 3vw;
+    width: 30vw;
+  }
+
+  .header {
+    font-size: 2vw;
+  }
+
+  a {
+    font-size: 2vw;
+  }
+
+  .logo {
+    width: 25vw;
+    height: 25vw;
+  }
 }

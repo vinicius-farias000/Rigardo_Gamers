@@ -38,21 +38,18 @@ h1 {
 }
 
 .imagens {
-    margin: 40px;
-    padding: 14px;
-    text-align: center;
-    margin-bottom: 20px;
-
-}
-
-.container img {
-    margin: 40px;
-    padding: 14px;
     display: flex;
-    float: right;
-    margin-left: 15px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
 
 }
+
+.card img {
+    width: 100%;
+    height: 50vw;
+}
+
 
 .header {
     background-color: var(--cor-header);
@@ -76,8 +73,7 @@ h1 {
     font-family: "Special Gothic Condensed One", sans-serif;
     font-weight: 400;
     font-style: normal;
-    /*font-weight: 400;
-    font-style: normal;*/
+    /*font-weight: 400;font-style: normal;*/
     font-size: 35px;
     text-decoration: none;
     color: var(--cor-texto);
@@ -128,7 +124,6 @@ h1 {
     font-size: 16px;
 }
 
-/*main*/
 .hum {
     font-size: 40px;
     font-family: Arial, Helvetica, sans-serif;
@@ -168,18 +163,11 @@ h1 {
     padding: 5px 5px;
 }
 
-:root {
-    --cor-header: rgb(60, 5, 5);
-    --cor-header2: rgb(87, 9, 9);
-    --cor-footer: rgb(60, 5, 5);
-    --cor-texto: white;
-}
-
 /*-------------------------------------------------------------------------------Carrossel---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 
 .Carrossel {
-    height: 100%;
-    width: 1300px;
+    height: 85%;
+    width: 87vw;
     overflow-x: auto;
     /* usado para fazer uma barra de scroll (x é para os lados e Y é para cima e para baixo) */
     margin: 50px auto;
@@ -192,7 +180,7 @@ h1 {
     scroll-snap-type: x mandatory;
     /* ativa o ajuste de rolagem( x mandatory, o x é o eixo e o mandatory torna esse ajuste obrigatorio*/
     overflow: hidden;
-    /* serve para  ocultar qualquer conteudo que ultrapasse a borda */
+    /* serve para ocultar qualquer conteudo que ultrapasse a borda */
 }
 
 .Carrossel::-webkit-scrollbar
@@ -251,8 +239,8 @@ h1 {
     display: flex;
     scroll-snap-align: start;
     /* serve para que no final da rolagem o elemento filho se alinhara com o inicio do conteiner da rolagem */
-    flex: 0 0 650px;
-    height: 600px;
+    flex: 0 0 100%;
+    height: 49vw;
     background-color: var(--cor-header);
     text-align: center;
     align-content: center;
@@ -263,4 +251,73 @@ h1 {
 .falei {
     padding-left: 86px;
     padding-right: 70px;
+}
+
+@media(max-width: 1000px) {
+    .Carrossel::scroll-button(left) {
+        top: 68%;
+    }
+
+    .Carrossel::scroll-button(right) {
+        top: 68%;
+    }
+
+    .card {
+        flex: 0 0 100vw;
+        height: 59vw;
+    }
+
+    .card img {
+        width: 100%;
+        height: 60vw;
+    }
+
+
+    .Carrossel {
+        width: 100%;
+        height: 70vw;
+    }
+
+    .imagens img {
+        width: 70%;
+        aspect-ratio: 10/7;
+    }
+
+    .imagens {
+        flex-direction: column;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    .he2escritas {
+        font-size: 4vw;
+    }
+
+
+    .rg {
+        font-size: 7vw;
+    }
+
+    h1 {
+        font-size: 7vw;
+    }
+
+    h2 {
+        font-size: 4vw;
+    }
+
+    h3 {
+        font-size: 3.9vw;
+
+    }
+
+    .header {
+        font-size: 2vw;
+    }
+
+    .logo {
+        width: 18vw;
+        height: 18vw;
+    }
 }
